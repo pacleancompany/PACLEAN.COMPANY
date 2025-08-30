@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="fa">
+<head>
+    <meta charset="UTF-8">
+    <title>سایت من</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <h1>سلام! خوش آمدی به سایت من</h1>
+    <p>این اولین صفحه سایت منه. به زودی مطالب جدید می‌ذارم!</p>
+    <img src="https://www.w3schools.com/html/pic_trulli.jpg" alt="تصویر نمونه">
+    <script>
+fetch('posts.txt')
+.then(response => response.text())
+.then(data => {
+    const postsContainer = document.createElement('div');
+    postsContainer.innerHTML = data.replace(/\n/g, "<br>");
+    document.body.appendChild(postsContainer);
+});
+</script>
+</body>
+</html>
+<!DOCTYPE html>
+<html lang="fa">
+<head>
+    <meta charset="UTF-8">
+    <title>پاکلین | شیشه پاک‌کن</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <h1>محصول ویژه پاکلین</h1>
+
+    <div class="product">
+        <img src="https://www.w3schools.com/html/pic_trulli.jpg" alt="شیشه پاک‌کن پاکلین" width="300">
+        <h2>شیشه پاک‌کن پاکلین</h2>
+        <p>شیشه پاک‌کن با کیفیت عالی، مناسب برای تمیز کردن شیشه‌ها بدون رد و لک. قدرت پاک‌کنندگی بالا و رایحه دلپذیر.</p>
+        <p><strong>قیمت:</strong></p>
+        <ul style="list-style:none; padding:0;">
+            <li>شِلی: <strong>۳۷۶,۰۰۰ تومان</strong></li>
+            <li>دونه‌ای: <strong>۴۷,۰۰۰ تومان</strong></li>
+        </ul>
+    </div>
+
+
+</body>
+<h1> ارسال به سراسر کشور </h1>
+<h1> جهت ثبت سفارش با ما در ارتباط باشید</h1>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+    <div class="contact">
+        <h3>📞 ثبت سفارش</h3>
+        <p>شماره تماس: <strong>09382364249</strong></p>
+        <p>ایمیل: <strong>*************@gmail.com</strong></p>
+    </div>
+</body>
+</html>
